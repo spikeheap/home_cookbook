@@ -61,7 +61,7 @@ recipeInstructions:
   - Heat the oil in a large heatproof casserole over a medium heat. Add the onion (with a pinch of salt)
     and cook for 5 minutes until softening, then stir in the garlic, celery and peppers
     and cook for a further 5 minutes.
-  - Turn the heat up, add the sausages and brown all over. 
+  - Turn the heat up, add the sausages and brown all over.
   - Deglaze with the marsala
   - Reduce to medium, sprinkle
     in the spices, stock cube, Hendersons, and mushroom dust and season well, then pour over the tomatoes and bring to a simmer.
