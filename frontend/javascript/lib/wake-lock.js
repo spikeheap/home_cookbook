@@ -13,6 +13,7 @@ export function setupWakeLock(button) {
   const labelEl  = button.querySelector(".tool__label");
   const labelOff = "Keep screen awake";
   const labelOn  = "Screen awake";
+  const labelFailed = "Can't keep awake";
 
   let sentinel = null;
   let intent   = false;
@@ -37,6 +38,7 @@ export function setupWakeLock(button) {
       intent   = false;
       sentinel = null;
       setVisual(false);
+      if (labelEl) labelEl.textContent = labelFailed;
     }
   }
 

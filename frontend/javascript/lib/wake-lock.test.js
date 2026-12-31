@@ -114,7 +114,7 @@ test("a rejected request keeps the button off and resets intent", async () => {
     await button.listeners.click();
 
     assert.strictEqual(button.attrs["aria-pressed"], "false");
-    assert.strictEqual(button.labelEl.textContent, "Keep screen awake");
+    assert.strictEqual(button.labelEl.textContent, "Can't keep awake");
     assert.deepStrictEqual(handle.getState(), { intent: false, hasSentinel: false });
   } finally {
     console.warn = originalWarn;

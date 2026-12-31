@@ -557,11 +557,14 @@ img { max-width: 100%; height: auto; }
   border-radius: 2px;
   font-family: var(--serif-body);
   font-size: 0.95rem;
+  /* Explicit so <button> and <div> tools come out the same height. */
+  line-height: 1.5;
   color: var(--ink-soft);
   cursor: pointer;
   transition: border-color 120ms ease, color 120ms ease, background 120ms ease;
 }
 
+.tool[hidden] { display: none; }
 .tool:hover { border-color: var(--rust); color: var(--rust); background: var(--paper); }
 .tool[aria-pressed="true"],
 .tool[data-state="added"] { border-color: var(--rust); background: var(--rust); color: var(--cream); }
@@ -572,7 +575,7 @@ img { max-width: 100%; height: auto; }
 
 .tool--scale {
   cursor: default;
-  padding: 0.2rem 0.4rem 0.2rem 0.75rem;
+  padding-right: 0.4rem;
   gap: 0.25rem;
 }
 
